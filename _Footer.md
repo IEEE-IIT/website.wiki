@@ -1,1 +1,0 @@
-Last revision September 25, 2015
