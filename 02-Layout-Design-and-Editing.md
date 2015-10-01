@@ -1,3 +1,4 @@
 ### YAML
 ### Liquid
+[https://github.com/Shopify/liquid/wiki/Liquid-for-Designers](https://github.com/Shopify/liquid/wiki/Liquid-for-Designers)
 ### Jekyll
