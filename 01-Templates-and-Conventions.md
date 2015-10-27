@@ -5,8 +5,7 @@ Convention for file name of these blog postings:
 That .md stands for markdown file, since we want the postings to be able to be written with markdown formatting.
 
 Put the [YAML](https://github.com/IEEE-IIT/website/wiki/02-Layout-Design-and-Editing) at the very top of markdown file.
-`
----
+`---
 layout: post
 title:  "Title"
 date:   YYYY-MM-DD HH:MM:SS
@@ -18,8 +17,7 @@ img: nopicture.jpg
 thumb: nopicture.jpg
 ---
 
-{text body}
-`
+{text body}`
 NOTE:
 * Write the categories in `camelHumps` format. No blank space in between!
 * nopicture.jpg is a template picture file, when there is no picture to go with the post. It is preferred when the post has a picture, which can either be obtained from the Publicity Chair, the Secretaries, or simply Google.
